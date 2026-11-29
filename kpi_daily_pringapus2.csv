@@ -1,34 +1,33 @@
 report_date,hub_name,ops_region,ops_province,(A1) %couriers with penalty point >= x vs target,(B2) 2W Dedicated & Plus Daily Active,(C1) 2W dedicated productivity vs target,(C1) 2W Plus Monthly Productivity,(C2) 3W dedicated productivity vs target,(C2) 4W dedicated productivity vs target,LM Hub Operator Productivity vs target,(D1) %Sameday Delivered STD,(D2) %NDD Eco Compliance,(D3) % Aging D+1 Parcels,(D4) % Return Rate,Week,Periode_Bulan,0_report_date,0_facility_name,region,province,city,total_inbound_sameday_std,total_sameday_std,total_inbound_sameday_std_nss,total_sameday_std_nss,facility
--,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,"Oct 28, 2026",Pringapus 2 Hub,Region 3,JaTengTim 1,JTG 12,1329,1324,3,3,-
-2026-10-28,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-10,-,-,Region 3,JaTengTim 1,JTG 12,1329,1324,3,3,Pringapus 2 Hub
-2026-10-29,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-10,-,-,Region 3,JaTengTim 1,JTG 12,1286,1269,2,1,Pringapus 2 Hub
-2026-10-30,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-10,-,-,Region 3,JaTengTim 1,JTG 12,1109,1094,4,2,Pringapus 2 Hub
-2026-10-31,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-10,-,-,Region 3,JaTengTim 1,JTG 12,1083,1074,1,1,Pringapus 2 Hub
-2026-11-01,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1143,1128,3,3,Pringapus 2 Hub
-2026-11-02,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 1,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1461,1456,6,6,Pringapus 2 Hub
-2026-11-03,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 1,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1230,1222,5,4,Pringapus 2 Hub
-2026-11-04,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 1,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1904,1897,7,7,Pringapus 2 Hub
-2026-11-05,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 1,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1638,1627,2,2,Pringapus 2 Hub
-2026-11-06,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 1,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1231,1221,2,2,Pringapus 2 Hub
-2026-11-07,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 1,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1197,1193,1,1,Pringapus 2 Hub
-2026-11-08,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 1,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1037,1032,2,1,Pringapus 2 Hub
-2026-11-09,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 2,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,916,911,2,1,Pringapus 2 Hub
-2026-11-10,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 2,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,813,807,1,1,Pringapus 2 Hub
-2026-11-11,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 2,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1429,1419,4,3,Pringapus 2 Hub
-2026-11-12,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 2,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1533,1518,1,1,Pringapus 2 Hub
-2026-11-13,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 2,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,2120,2101,1,1,Pringapus 2 Hub
-2026-11-14,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 2,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1955,1939,3,3,Pringapus 2 Hub
-2026-11-15,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 2,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1119,1109,3,3,Pringapus 2 Hub
-2026-11-16,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 3,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,907,902,3,2,Pringapus 2 Hub
-2026-11-17,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 3,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,736,730,2,2,Pringapus 2 Hub
-2026-11-18,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 3,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1496,1484,1,1,Pringapus 2 Hub
-2026-11-19,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 3,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1065,1050,4,3,Pringapus 2 Hub
-2026-11-20,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 3,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,992,987,4,2,Pringapus 2 Hub
-2026-11-21,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 3,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,924,911,2,1,Pringapus 2 Hub
-2026-11-22,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 3,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,790,783,0,0,Pringapus 2 Hub
-2026-11-23,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,862,854,3,3,Pringapus 2 Hub
-2026-11-24,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,616,614,1,1,Pringapus 2 Hub
-2026-11-25,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1132,1125,2,2,Pringapus 2 Hub
-2026-11-26,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1124,1114,1,1,Pringapus 2 Hub
-2026-11-27,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1228,1214,3,1,Pringapus 2 Hub
-2026-11-28,-,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,950,939,7,3,Pringapus 2 Hub
+2026-10-28,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-10,-,-,Region 3,JaTengTim 1,JTG 12,1329,1324,3,3,Pringapus 2 Hub
+2026-10-29,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-10,-,-,Region 3,JaTengTim 1,JTG 12,1286,1269,2,1,Pringapus 2 Hub
+2026-10-30,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-10,-,-,Region 3,JaTengTim 1,JTG 12,1109,1094,4,2,Pringapus 2 Hub
+2026-10-31,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-10,-,-,Region 3,JaTengTim 1,JTG 12,1083,1074,1,1,Pringapus 2 Hub
+2026-11-01,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1143,1128,3,3,Pringapus 2 Hub
+2026-11-02,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 1,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1461,1456,6,6,Pringapus 2 Hub
+2026-11-03,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 1,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1230,1222,5,4,Pringapus 2 Hub
+2026-11-04,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 1,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1904,1897,7,7,Pringapus 2 Hub
+2026-11-05,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 1,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1638,1627,2,2,Pringapus 2 Hub
+2026-11-06,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 1,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1231,1221,2,2,Pringapus 2 Hub
+2026-11-07,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 1,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1197,1193,1,1,Pringapus 2 Hub
+2026-11-08,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 1,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1037,1032,2,1,Pringapus 2 Hub
+2026-11-09,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 2,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,916,911,2,1,Pringapus 2 Hub
+2026-11-10,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 2,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,813,807,1,1,Pringapus 2 Hub
+2026-11-11,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 2,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1429,1419,4,3,Pringapus 2 Hub
+2026-11-12,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 2,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1533,1518,1,1,Pringapus 2 Hub
+2026-11-13,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 2,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,2120,2101,1,1,Pringapus 2 Hub
+2026-11-14,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 2,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1955,1939,3,3,Pringapus 2 Hub
+2026-11-15,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 2,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1119,1109,3,3,Pringapus 2 Hub
+2026-11-16,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 3,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,907,902,3,2,Pringapus 2 Hub
+2026-11-17,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 3,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,736,730,2,2,Pringapus 2 Hub
+2026-11-18,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 3,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1496,1484,1,1,Pringapus 2 Hub
+2026-11-19,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 3,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1065,1050,4,3,Pringapus 2 Hub
+2026-11-20,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 3,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,992,987,4,2,Pringapus 2 Hub
+2026-11-21,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 3,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,924,911,2,1,Pringapus 2 Hub
+2026-11-22,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 3,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,790,783,0,0,Pringapus 2 Hub
+2026-11-23,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,862,854,3,3,Pringapus 2 Hub
+2026-11-24,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,616,614,1,1,Pringapus 2 Hub
+2026-11-25,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1132,1125,2,2,Pringapus 2 Hub
+2026-11-26,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1124,1114,1,1,Pringapus 2 Hub
+2026-11-27,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,1228,1214,3,1,Pringapus 2 Hub
+2026-11-28,Pringapus 2 Hub,-,-,-,-,-,-,-,-,-,-,-,-,-,Week 4,2026-11,-,-,Region 3,JaTengTim 1,JTG 12,950,939,7,3,Pringapus 2 Hub
