@@ -1,6 +1,6 @@
 {
   "hub_name": "Pringapus 2 Hub",
-  "last_updated": "2026-12-16 23:35:47",
+  "last_updated": "2026-12-17 17:15:33",
   "lm_daily": [
     {
       "report_date": "2026-11-04",
@@ -996,7 +996,7 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "2528",
+      "total_inbound_sameday_std": "2526",
       "total_sameday_std": "2450",
       "total_inbound_sameday_std_nss": "2",
       "total_sameday_std_nss": "2"
@@ -1023,7 +1023,7 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "2302",
+      "total_inbound_sameday_std": "2292",
       "total_sameday_std": "2266",
       "total_inbound_sameday_std_nss": "6",
       "total_sameday_std_nss": "4"
@@ -1050,7 +1050,7 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "2120",
+      "total_inbound_sameday_std": "2110",
       "total_sameday_std": "2030",
       "total_inbound_sameday_std_nss": "4",
       "total_sameday_std_nss": "2"
@@ -1073,12 +1073,12 @@
       "(D4) % Return Rate": "0.04%",
       "Week": "Week 2",
       "Periode_Bulan": "2026-12",
-      "facility": "-",
-      "region": "-",
-      "province": "-",
-      "city": "-",
-      "total_inbound_sameday_std": "-",
-      "total_sameday_std": "-",
+      "facility": "Pringapus 2 Hub",
+      "region": "Region 3",
+      "province": "JaTengTim 1",
+      "city": "JTG 12",
+      "total_inbound_sameday_std": "1497",
+      "total_sameday_std": "1418",
       "total_inbound_sameday_std_nss": "-",
       "total_sameday_std_nss": "-"
     },
@@ -1100,12 +1100,12 @@
       "(D4) % Return Rate": "0.08%",
       "Week": "Week 3",
       "Periode_Bulan": "2026-12",
-      "facility": "-",
-      "region": "-",
-      "province": "-",
-      "city": "-",
-      "total_inbound_sameday_std": "-",
-      "total_sameday_std": "-",
+      "facility": "Pringapus 2 Hub",
+      "region": "Region 3",
+      "province": "JaTengTim 1",
+      "city": "JTG 12",
+      "total_inbound_sameday_std": "2578",
+      "total_sameday_std": "2417",
       "total_inbound_sameday_std_nss": "-",
       "total_sameday_std_nss": "-"
     },
@@ -1127,14 +1127,14 @@
       "(D4) % Return Rate": "0.00%",
       "Week": "Week 3",
       "Periode_Bulan": "2026-12",
-      "facility": "-",
-      "region": "-",
-      "province": "-",
-      "city": "-",
-      "total_inbound_sameday_std": "-",
-      "total_sameday_std": "-",
-      "total_inbound_sameday_std_nss": "-",
-      "total_sameday_std_nss": "-"
+      "facility": "Pringapus 2 Hub",
+      "region": "Region 3",
+      "province": "JaTengTim 1",
+      "city": "JTG 12",
+      "total_inbound_sameday_std": "3786",
+      "total_sameday_std": "3694",
+      "total_inbound_sameday_std_nss": "2",
+      "total_sameday_std_nss": "0"
     }
   ],
   "lm_weekly": [
