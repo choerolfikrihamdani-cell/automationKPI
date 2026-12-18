@@ -1,6 +1,6 @@
 {
   "hub_name": "Pringapus 2 Hub",
-  "last_updated": "2026-12-17 20:34:52",
+  "last_updated": "2026-12-18 09:49:57",
   "lm_daily": [
     {
       "report_date": "2026-11-04",
@@ -1104,7 +1104,7 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "2578",
+      "total_inbound_sameday_std": "2577",
       "total_sameday_std": "2417",
       "total_inbound_sameday_std_nss": "-",
       "total_sameday_std_nss": "-"
@@ -1131,10 +1131,37 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "3786",
+      "total_inbound_sameday_std": "3766",
       "total_sameday_std": "3694",
       "total_inbound_sameday_std_nss": "2",
       "total_sameday_std_nss": "0"
+    },
+    {
+      "report_date": "2026-12-16",
+      "hub_name": "Pringapus 2 Hub",
+      "ops_region": "-",
+      "ops_province": "-",
+      "(A1) %couriers with penalty point >= x vs target": "-",
+      "(B2) 2W Dedicated & Plus Daily Active": "-",
+      "(C1) 2W dedicated productivity vs target": "-",
+      "(C1) 2W Plus Monthly Productivity": "-",
+      "(C2) 3W dedicated productivity vs target": "-",
+      "(C2) 4W dedicated productivity vs target": "-",
+      "LM Hub Operator Productivity vs target": "-",
+      "(D1) %Sameday Delivered STD": "-",
+      "(D2) %NDD Eco Compliance": "-",
+      "(D3) % Aging D+1 Parcels": "-",
+      "(D4) % Return Rate": "-",
+      "Week": "Week 3",
+      "Periode_Bulan": "2026-12",
+      "facility": "Pringapus 2 Hub",
+      "region": "Region 3",
+      "province": "JaTengTim 1",
+      "city": "JTG 12",
+      "total_inbound_sameday_std": "4354",
+      "total_sameday_std": "4242",
+      "total_inbound_sameday_std_nss": "10",
+      "total_sameday_std_nss": "2"
     }
   ],
   "lm_weekly": [
