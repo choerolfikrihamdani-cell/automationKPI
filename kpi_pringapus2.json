@@ -1,6 +1,6 @@
 {
   "hub_name": "Pringapus 2 Hub",
-  "last_updated": "2026-12-28 22:58:34",
+  "last_updated": "2026-12-29 14:18:21",
   "lm_daily": [
     {
       "report_date": "2026-11-04",
@@ -618,10 +618,10 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "2248",
-      "total_sameday_std": "2228",
-      "total_inbound_sameday_std_nss": "2",
-      "total_sameday_std_nss": "2"
+      "total_inbound_sameday_std": "1124",
+      "total_sameday_std": "1114",
+      "total_inbound_sameday_std_nss": "1",
+      "total_sameday_std_nss": "1"
     },
     {
       "report_date": "2026-11-27",
@@ -645,10 +645,10 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "2448",
-      "total_sameday_std": "2428",
-      "total_inbound_sameday_std_nss": "2",
-      "total_sameday_std_nss": "2"
+      "total_inbound_sameday_std": "1224",
+      "total_sameday_std": "1214",
+      "total_inbound_sameday_std_nss": "1",
+      "total_sameday_std_nss": "1"
     },
     {
       "report_date": "2026-11-28",
@@ -672,10 +672,10 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "1894",
-      "total_sameday_std": "1878",
-      "total_inbound_sameday_std_nss": "6",
-      "total_sameday_std_nss": "6"
+      "total_inbound_sameday_std": "947",
+      "total_sameday_std": "939",
+      "total_inbound_sameday_std_nss": "3",
+      "total_sameday_std_nss": "3"
     },
     {
       "report_date": "2026-11-29",
@@ -699,10 +699,10 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "1690",
-      "total_sameday_std": "1676",
-      "total_inbound_sameday_std_nss": "4",
-      "total_sameday_std_nss": "4"
+      "total_inbound_sameday_std": "845",
+      "total_sameday_std": "838",
+      "total_inbound_sameday_std_nss": "2",
+      "total_sameday_std_nss": "2"
     },
     {
       "report_date": "2026-11-30",
@@ -726,10 +726,10 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "1648",
-      "total_sameday_std": "1626",
-      "total_inbound_sameday_std_nss": "2",
-      "total_sameday_std_nss": "2"
+      "total_inbound_sameday_std": "824",
+      "total_sameday_std": "813",
+      "total_inbound_sameday_std_nss": "1",
+      "total_sameday_std_nss": "1"
     },
     {
       "report_date": "2026-12-01",
@@ -780,10 +780,10 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "2278",
-      "total_sameday_std": "2272",
-      "total_inbound_sameday_std_nss": "4",
-      "total_sameday_std_nss": "4"
+      "total_inbound_sameday_std": "1139",
+      "total_sameday_std": "1136",
+      "total_inbound_sameday_std_nss": "2",
+      "total_sameday_std_nss": "2"
     },
     {
       "report_date": "2026-12-03",
@@ -807,10 +807,10 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "4470",
-      "total_sameday_std": "4416",
-      "total_inbound_sameday_std_nss": "6",
-      "total_sameday_std_nss": "6"
+      "total_inbound_sameday_std": "2235",
+      "total_sameday_std": "2208",
+      "total_inbound_sameday_std_nss": "3",
+      "total_sameday_std_nss": "3"
     },
     {
       "report_date": "2026-12-04",
@@ -834,10 +834,10 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "2676",
-      "total_sameday_std": "2646",
-      "total_inbound_sameday_std_nss": "6",
-      "total_sameday_std_nss": "6"
+      "total_inbound_sameday_std": "1338",
+      "total_sameday_std": "1323",
+      "total_inbound_sameday_std_nss": "3",
+      "total_sameday_std_nss": "3"
     },
     {
       "report_date": "2026-12-05",
@@ -861,10 +861,10 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "2542",
-      "total_sameday_std": "2466",
-      "total_inbound_sameday_std_nss": "4",
-      "total_sameday_std_nss": "2"
+      "total_inbound_sameday_std": "1271",
+      "total_sameday_std": "1233",
+      "total_inbound_sameday_std_nss": "2",
+      "total_sameday_std_nss": "1"
     },
     {
       "report_date": "2026-12-06",
@@ -888,10 +888,10 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "2058",
-      "total_sameday_std": "2038",
-      "total_inbound_sameday_std_nss": "2",
-      "total_sameday_std_nss": "2"
+      "total_inbound_sameday_std": "1029",
+      "total_sameday_std": "1019",
+      "total_inbound_sameday_std_nss": "1",
+      "total_sameday_std_nss": "1"
     },
     {
       "report_date": "2026-12-07",
@@ -915,10 +915,10 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "1782",
-      "total_sameday_std": "1770",
-      "total_inbound_sameday_std_nss": "2",
-      "total_sameday_std_nss": "2"
+      "total_inbound_sameday_std": "891",
+      "total_sameday_std": "885",
+      "total_inbound_sameday_std_nss": "1",
+      "total_sameday_std_nss": "1"
     },
     {
       "report_date": "2026-12-08",
@@ -942,10 +942,10 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "1532",
-      "total_sameday_std": "1496",
-      "total_inbound_sameday_std_nss": "4",
-      "total_sameday_std_nss": "4"
+      "total_inbound_sameday_std": "766",
+      "total_sameday_std": "748",
+      "total_inbound_sameday_std_nss": "2",
+      "total_sameday_std_nss": "2"
     },
     {
       "report_date": "2026-12-09",
@@ -996,10 +996,10 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "2526",
-      "total_sameday_std": "2450",
-      "total_inbound_sameday_std_nss": "2",
-      "total_sameday_std_nss": "2"
+      "total_inbound_sameday_std": "1263",
+      "total_sameday_std": "1225",
+      "total_inbound_sameday_std_nss": "1",
+      "total_sameday_std_nss": "1"
     },
     {
       "report_date": "2026-12-11",
@@ -1023,10 +1023,10 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "2292",
-      "total_sameday_std": "2266",
-      "total_inbound_sameday_std_nss": "6",
-      "total_sameday_std_nss": "4"
+      "total_inbound_sameday_std": "1146",
+      "total_sameday_std": "1133",
+      "total_inbound_sameday_std_nss": "3",
+      "total_sameday_std_nss": "2"
     },
     {
       "report_date": "2026-12-12",
@@ -1050,10 +1050,10 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "2110",
-      "total_sameday_std": "2030",
-      "total_inbound_sameday_std_nss": "4",
-      "total_sameday_std_nss": "2"
+      "total_inbound_sameday_std": "1055",
+      "total_sameday_std": "1015",
+      "total_inbound_sameday_std_nss": "2",
+      "total_sameday_std_nss": "1"
     },
     {
       "report_date": "2026-12-13",
@@ -1158,10 +1158,10 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "4276",
-      "total_sameday_std": "4242",
-      "total_inbound_sameday_std_nss": "2",
-      "total_sameday_std_nss": "2"
+      "total_inbound_sameday_std": "2137",
+      "total_sameday_std": "2121",
+      "total_inbound_sameday_std_nss": "1",
+      "total_sameday_std_nss": "1"
     },
     {
       "report_date": "2026-12-17",
@@ -1185,10 +1185,10 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "2440",
-      "total_sameday_std": "2408",
-      "total_inbound_sameday_std_nss": "4",
-      "total_sameday_std_nss": "4"
+      "total_inbound_sameday_std": "1220",
+      "total_sameday_std": "1204",
+      "total_inbound_sameday_std_nss": "2",
+      "total_sameday_std_nss": "2"
     },
     {
       "report_date": "2026-12-18",
@@ -1212,10 +1212,10 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "2264",
-      "total_sameday_std": "2164",
-      "total_inbound_sameday_std_nss": "6",
-      "total_sameday_std_nss": "4"
+      "total_inbound_sameday_std": "1130",
+      "total_sameday_std": "1082",
+      "total_inbound_sameday_std_nss": "2",
+      "total_sameday_std_nss": "2"
     },
     {
       "report_date": "2026-12-19",
@@ -1239,7 +1239,7 @@
       "region": "Region 3",
       "province": "JaTengTim 1",
       "city": "JTG 12",
-      "total_inbound_sameday_std": "917",
+      "total_inbound_sameday_std": "912",
       "total_sameday_std": "896",
       "total_inbound_sameday_std_nss": "-",
       "total_sameday_std_nss": "-"
@@ -1262,14 +1262,14 @@
       "(D4) % Return Rate": "0.00%",
       "Week": "Week 3",
       "Periode_Bulan": "2026-12",
-      "facility": "-",
-      "region": "-",
-      "province": "-",
-      "city": "-",
-      "total_inbound_sameday_std": "-",
-      "total_sameday_std": "-",
-      "total_inbound_sameday_std_nss": "-",
-      "total_sameday_std_nss": "-"
+      "facility": "Pringapus 2 Hub",
+      "region": "Region 3",
+      "province": "JaTengTim 1",
+      "city": "JTG 12",
+      "total_inbound_sameday_std": "712",
+      "total_sameday_std": "706",
+      "total_inbound_sameday_std_nss": "2",
+      "total_sameday_std_nss": "2"
     },
     {
       "report_date": "2026-12-21",
@@ -1289,14 +1289,14 @@
       "(D4) % Return Rate": "0.05%",
       "Week": "Week 4",
       "Periode_Bulan": "2026-12",
-      "facility": "-",
-      "region": "-",
-      "province": "-",
-      "city": "-",
-      "total_inbound_sameday_std": "-",
-      "total_sameday_std": "-",
-      "total_inbound_sameday_std_nss": "-",
-      "total_sameday_std_nss": "-"
+      "facility": "Pringapus 2 Hub",
+      "region": "Region 3",
+      "province": "JaTengTim 1",
+      "city": "JTG 12",
+      "total_inbound_sameday_std": "782",
+      "total_sameday_std": "772",
+      "total_inbound_sameday_std_nss": "1",
+      "total_sameday_std_nss": "1"
     },
     {
       "report_date": "2026-12-22",
@@ -1316,12 +1316,12 @@
       "(D4) % Return Rate": "0.04%",
       "Week": "Week 4",
       "Periode_Bulan": "2026-12",
-      "facility": "-",
-      "region": "-",
-      "province": "-",
-      "city": "-",
-      "total_inbound_sameday_std": "-",
-      "total_sameday_std": "-",
+      "facility": "Pringapus 2 Hub",
+      "region": "Region 3",
+      "province": "JaTengTim 1",
+      "city": "JTG 12",
+      "total_inbound_sameday_std": "618",
+      "total_sameday_std": "603",
       "total_inbound_sameday_std_nss": "-",
       "total_sameday_std_nss": "-"
     },
@@ -1343,14 +1343,14 @@
       "(D4) % Return Rate": "0.00%",
       "Week": "Week 4",
       "Periode_Bulan": "2026-12",
-      "facility": "-",
-      "region": "-",
-      "province": "-",
-      "city": "-",
-      "total_inbound_sameday_std": "-",
-      "total_sameday_std": "-",
-      "total_inbound_sameday_std_nss": "-",
-      "total_sameday_std_nss": "-"
+      "facility": "Pringapus 2 Hub",
+      "region": "Region 3",
+      "province": "JaTengTim 1",
+      "city": "JTG 12",
+      "total_inbound_sameday_std": "1064",
+      "total_sameday_std": "1051",
+      "total_inbound_sameday_std_nss": "1",
+      "total_sameday_std_nss": "1"
     },
     {
       "report_date": "2026-12-24",
@@ -1370,14 +1370,14 @@
       "(D4) % Return Rate": "0.00%",
       "Week": "Week 4",
       "Periode_Bulan": "2026-12",
-      "facility": "-",
-      "region": "-",
-      "province": "-",
-      "city": "-",
-      "total_inbound_sameday_std": "-",
-      "total_sameday_std": "-",
-      "total_inbound_sameday_std_nss": "-",
-      "total_sameday_std_nss": "-"
+      "facility": "Pringapus 2 Hub",
+      "region": "Region 3",
+      "province": "JaTengTim 1",
+      "city": "JTG 12",
+      "total_inbound_sameday_std": "835",
+      "total_sameday_std": "816",
+      "total_inbound_sameday_std_nss": "1",
+      "total_sameday_std_nss": "1"
     },
     {
       "report_date": "2026-12-25",
@@ -1397,12 +1397,12 @@
       "(D4) % Return Rate": "0.21%",
       "Week": "Week 4",
       "Periode_Bulan": "2026-12",
-      "facility": "-",
-      "region": "-",
-      "province": "-",
-      "city": "-",
-      "total_inbound_sameday_std": "-",
-      "total_sameday_std": "-",
+      "facility": "Pringapus 2 Hub",
+      "region": "Region 3",
+      "province": "JaTengTim 1",
+      "city": "JTG 12",
+      "total_inbound_sameday_std": "732",
+      "total_sameday_std": "722",
       "total_inbound_sameday_std_nss": "-",
       "total_sameday_std_nss": "-"
     },
@@ -1424,14 +1424,14 @@
       "(D4) % Return Rate": "0.06%",
       "Week": "Week 4",
       "Periode_Bulan": "2026-12",
-      "facility": "-",
-      "region": "-",
-      "province": "-",
-      "city": "-",
-      "total_inbound_sameday_std": "-",
-      "total_sameday_std": "-",
-      "total_inbound_sameday_std_nss": "-",
-      "total_sameday_std_nss": "-"
+      "facility": "Pringapus 2 Hub",
+      "region": "Region 3",
+      "province": "JaTengTim 1",
+      "city": "JTG 12",
+      "total_inbound_sameday_std": "807",
+      "total_sameday_std": "802",
+      "total_inbound_sameday_std_nss": "2",
+      "total_sameday_std_nss": "2"
     },
     {
       "report_date": "2026-12-27",
@@ -1451,14 +1451,14 @@
       "(D4) % Return Rate": "0.00%",
       "Week": "Week 4",
       "Periode_Bulan": "2026-12",
-      "facility": "-",
-      "region": "-",
-      "province": "-",
-      "city": "-",
-      "total_inbound_sameday_std": "-",
-      "total_sameday_std": "-",
-      "total_inbound_sameday_std_nss": "-",
-      "total_sameday_std_nss": "-"
+      "facility": "Pringapus 2 Hub",
+      "region": "Region 3",
+      "province": "JaTengTim 1",
+      "city": "JTG 12",
+      "total_inbound_sameday_std": "730",
+      "total_sameday_std": "713",
+      "total_inbound_sameday_std_nss": "1",
+      "total_sameday_std_nss": "0"
     }
   ],
   "lm_weekly": [
